@@ -1,0 +1,49 @@
+{
+  "produtos": [
+    {
+      "id": 1,
+      "title": "O Pequeno Príncipe",
+      "category": "Literatura",
+      "price": 39.90,
+      "image": "https://picsum.photos/200/250?1",
+      "rating": 5,
+      "description": "Um clássico da literatura infantil que encanta leitores de todas as idades. Uma história poética sobre um pequeno príncipe que viaja por diversos planetas.",
+      "author": "Antoine de Saint-Exupéry",
+      "pages": 96
+    },
+    {
+      "id": 2,
+      "title": "Pai Rico, Pai Pobre",
+      "category": "Finanças",
+      "price": 49.90,
+      "image": "https://picsum.photos/200/250?2",
+      "rating": 4,
+      "description": "Um livro essencial sobre educação financeira que contrasta as filosofias de dois pais: um rico e outro pobre. Aprenda como construir riqueza.",
+      "author": "Robert T. Kiyosaki",
+      "pages": 336
+    },
+    {
+      "id": 3,
+      "title": "O Poder do Hábito",
+      "category": "Autoajuda",
+      "price": 59.90,
+      "image": "https://picsum.photos/200/250?3",
+      "rating": 5,
+      "description": "Descubra como os hábitos funcionam e como mudá-los para melhorar sua vida pessoal e profissional. Baseado em pesquisas científicas.",
+      "author": "Charles Duhigg",
+      "pages": 408
+    },
+    {
+      "id": 4,
+      "title": "A Sutil Arte de Ligar o F*da-se",
+      "category": "Autoajuda",
+      "price": 64.90,
+      "image": "https://picsum.photos/200/250?4",
+      "rating": 4,
+      "description": "Uma abordagem descontraída e irreverente sobre como viver uma vida melhor. Um bestseller que questiona os conselhos convencionais.",
+      "author": "Mark Manson",
+      "pages": 224
+    }
+  ]
+}
+
